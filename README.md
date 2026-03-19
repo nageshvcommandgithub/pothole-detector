@@ -1,6 +1,6 @@
 # Pothole Detection & Tracking System
 
-A comprehensive system for detecting, tracking, and managing pothole reports using mobile capture, GPS tracking, and automated detection.
+A comprehensive system for detecting, tracking, and managing pothole reports using mobile capture, GPS tracking, and automated detection. Designed for Indian roads and can be adapted for any region.
 
 ## Architecture
 
